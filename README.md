@@ -31,7 +31,7 @@ Scored work from [DataDriven](https://datadriven.io/u/iamhsk), committed here as
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-10-20 |
 | [Long Time No See](./practice/sql/long-time-no-see) | SQL | Hard | 2026-10-19 |
 | [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Medium | 2026-10-18 |
-| [Power Users by Session Activity](./practice/sql/power-users-by-session-activity) | SQL | Medium | 2026-10-18 |
+| [Down the Rabbit Hole](./practice/sql/down-the-rabbit-hole) | SQL | Medium | 2026-10-18 |
 | [Friends in Low Standing](./practice/sql/friends-in-low-standing) | SQL | Medium | 2026-10-18 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-10-16 |
 | [Weekend Warriors](./practice/sql/weekend-warriors) | SQL | Medium | 2026-10-15 |
