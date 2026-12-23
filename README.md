@@ -25,7 +25,7 @@ Scored work from [DataDriven](https://datadriven.io/u/iamhsk), committed here as
 | [Above Category Average](./practice/sql/above-category-average) | SQL | Medium | 2026-10-20 |
 | [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-10-20 |
 | [Average Spending by Account Status](./practice/sql/average-spending-by-account-status) | SQL | Medium | 2026-10-20 |
-| [User Session Roster](./practice/sql/user-session-roster) | SQL | Easy | 2026-10-20 |
+| [Signs of Life](./practice/sql/signs-of-life) | SQL | Easy | 2026-10-20 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-10-20 |
 | [Above the Rest](./practice/sql/above-the-rest) | SQL | Medium | 2026-10-20 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-10-20 |
