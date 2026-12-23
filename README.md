@@ -36,7 +36,7 @@ Scored work from [DataDriven](https://datadriven.io/u/iamhsk), committed here as
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-10-16 |
 | [Weekend Warriors](./practice/sql/weekend-warriors) | SQL | Medium | 2026-10-15 |
 | [Double Vision](./practice/sql/double-vision) | SQL | Medium | 2026-10-15 |
-| [Buyers Who Never Browsed](./practice/sql/buyers-who-never-browsed) | SQL | Medium | 2026-10-15 |
+| [Sight Unseen](./practice/sql/sight-unseen) | SQL | Medium | 2026-10-15 |
 
 <!-- datadriven:index:end -->
 
