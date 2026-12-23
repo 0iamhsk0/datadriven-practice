@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/iamhsk), committed here as
 |---|---|---|---|
 | [Repeat Offenders](./practice/sql/repeat-offenders) | SQL | Hard | 2026-10-22 |
 | [Past Its Prime](./practice/sql/past-its-prime) | SQL | Medium | 2026-10-21 |
-| [High-Rated In-Stock Percentage](./practice/sql/high-rated-in-stock-percentage) | SQL | Easy | 2026-10-21 |
+| [The Good Stuff](./practice/sql/the-good-stuff) | SQL | Easy | 2026-10-21 |
 | [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Hard | 2026-10-21 |
 | [Against the Clock](./practice/sql/against-the-clock) | SQL | Hard | 2026-10-21 |
 | [The Opening Run](./practice/sql/the-opening-run) | SQL | Easy | 2026-10-21 |
