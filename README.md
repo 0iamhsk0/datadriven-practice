@@ -19,7 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/iamhsk), committed here as
 | [The Price of Curiosity](./practice/sql/the-price-of-curiosity) | SQL | Easy | 2026-10-20 |
 | [Strangers and Regulars](./practice/sql/strangers-and-regulars) | SQL | Easy | 2026-10-20 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-10-20 |
-| [The Token Census](./practice/sql/the-token-census) | SQL | Easy | 2026-10-20 |
+| [Changing the Locks](./practice/sql/changing-the-locks) | SQL | Easy | 2026-10-20 |
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-10-20 |
 | [Keys That Turned](./practice/sql/keys-that-turned) | SQL | Easy | 2026-10-20 |
 | [The Shop Window](./practice/sql/the-shop-window) | SQL | Medium | 2026-10-20 |
