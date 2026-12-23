@@ -17,7 +17,7 @@ Scored work from [DataDriven](https://datadriven.io/u/iamhsk), committed here as
 | [Where the Noise Lives](./practice/sql/where-the-noise-lives) | SQL | Medium | 2026-10-20 |
 | [Events by Month Across Years](./practice/sql/events-by-month-across-years) | SQL | Easy | 2026-10-20 |
 | [The Price of Curiosity](./practice/sql/the-price-of-curiosity) | SQL | Easy | 2026-10-20 |
-| [Activity Histogram](./practice/sql/activity-histogram) | SQL | Easy | 2026-10-20 |
+| [Strangers and Regulars](./practice/sql/strangers-and-regulars) | SQL | Easy | 2026-10-20 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-10-20 |
 | [The Token Census](./practice/sql/the-token-census) | SQL | Easy | 2026-10-20 |
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-10-20 |
