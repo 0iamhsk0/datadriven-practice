@@ -24,7 +24,7 @@ Scored work from [DataDriven](https://datadriven.io/u/iamhsk), committed here as
 | [Keys That Turned](./practice/sql/keys-that-turned) | SQL | Easy | 2026-10-20 |
 | [The Shop Window](./practice/sql/the-shop-window) | SQL | Medium | 2026-10-20 |
 | [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-10-20 |
-| [Average Spending by Account Status](./practice/sql/average-spending-by-account-status) | SQL | Medium | 2026-10-20 |
+| [Status Symbols](./practice/sql/status-symbols) | SQL | Medium | 2026-10-20 |
 | [Signs of Life](./practice/sql/signs-of-life) | SQL | Easy | 2026-10-20 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-10-20 |
 | [Above the Rest](./practice/sql/above-the-rest) | SQL | Medium | 2026-10-20 |
