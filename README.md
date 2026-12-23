@@ -15,7 +15,7 @@ Scored work from [DataDriven](https://datadriven.io/u/iamhsk), committed here as
 | [Against the Clock](./practice/sql/against-the-clock) | SQL | Hard | 2026-10-21 |
 | [The Opening Run](./practice/sql/the-opening-run) | SQL | Easy | 2026-10-21 |
 | [Where the Noise Lives](./practice/sql/where-the-noise-lives) | SQL | Medium | 2026-10-20 |
-| [Events by Month Across Years](./practice/sql/events-by-month-across-years) | SQL | Easy | 2026-10-20 |
+| [The Usual Months](./practice/sql/the-usual-months) | SQL | Easy | 2026-10-20 |
 | [The Price of Curiosity](./practice/sql/the-price-of-curiosity) | SQL | Easy | 2026-10-20 |
 | [Strangers and Regulars](./practice/sql/strangers-and-regulars) | SQL | Easy | 2026-10-20 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-10-20 |
